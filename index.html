@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Students</h1>
+
+    <form class="add-student" action="" name="add-user">
+        <input type="text" name="firstname" placeholder="Firstname" required>
+        <input type="text" name="surname" placeholder="Surname" required>
+        <button class="btn-add" type="submit">Add</button>
+    </form>
+
+    <div class="controls">
+        <input type="search" id="search" placeholder="Search by name" aria-label="Search by first name or surname">
+        <select id="sort" aria-label="Sort by surname">
+            <option value="none">Without sorting</option>
+            <option value="asc">Surname A-Z</option>
+            <option value="desc">Surname Z-A</option>
+        </select>
+    </div>
+
+    <div class="wrap" id="student-list"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

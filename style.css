@@ -1,0 +1,14 @@
+.row{
+    display: grid;
+    width: 600px;
+    margin: 20px 0;
+    grid-template-columns: 1fr 1fr auto auto;
+    gap: 16px;
+    border-bottom: 1px solid black;
+}
+.controls{
+    margin-top: 20px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
